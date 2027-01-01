@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How Modern Websites Are Built | DevJournal</title>
+  <style>
+    :root { color-scheme: light dark; --bg:#f4f6fb; --surface:#fff; --text:#1c2333; --muted:#566079; --accent:#3346d3; --line:#dce1ee; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0f1422; --surface:#171e30; --text:#e8ebf5; --muted:#a5aec6; --accent:#96a4ff; --line:#2b344d; }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin:0; background:var(--bg); color:var(--text); font:1rem/1.75 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    a { color:var(--accent); }
+    .wrap { max-width:48rem; margin:auto; padding:0 1.25rem; }
+    .topbar { background:var(--surface); border-bottom:1px solid var(--line); }
+    nav { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.5rem; padding-top:1rem; padding-bottom:1rem; }
+    nav a { text-decoration:none; margin-right:1rem; }
+    .hero { padding-top:2.5rem; padding-bottom:1.5rem; }
+    h1 { font-size:clamp(2rem, 7vw, 3rem); line-height:1.15; margin:0 0 .75rem; letter-spacing:-.02em; }
+    h2 { font-size:1.4rem; line-height:1.3; margin-top:0; }
+    .lead { color:var(--muted); font-size:1.15rem; margin:0; }
+    img { display:block; width:100%; height:auto; border-radius:12px; }
+    section { background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:1.5rem; margin:1.5rem 0; }
+    li { margin-bottom:.5rem; }
+    footer { text-align:center; color:var(--muted); padding:1.5rem; border-top:1px solid var(--line); margin-top:2rem; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="topbar">
+      <nav class="wrap" aria-label="Main">
+        <strong>DevJournal</strong>
+        <div>
+          <a href="#basics">Basics</a>
+          <a href="#process">Process</a>
+          <a href="#skills">Skills</a>
+        </div>
+      </nav>
+    </div>
+    <div class="wrap hero">
+      <h1>How Modern Websites Are Built</h1>
+      <p class="lead">A beginner’s guide to the languages and workflow behind web development.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article>
+
+      <img width="1280" alt="Close-up of colorful source code on a computer screen"
+        src="https://cdn.pixabay.com/photo/2016/11/19/14/00/code-1839406_1280.jpg">
+
+      <section id="basics">
+        <h2>The three core technologies</h2>
+        <p>Every website you visit relies on a few key technologies in the browser. <strong>HTML</strong> gives a page its structure, such as headings, paragraphs and images. <strong>CSS</strong> controls its appearance, including colors, spacing and layout. <strong>JavaScript</strong> adds behavior, such as menus, form checks and live updates.</p>
+        <p>Good developers think about <em>more than appearance</em>. A professional website should load quickly, work on phones and desktops, and be usable by people with disabilities. Semantic HTML helps screen readers and search engines understand the content.</p>
+      </section>
+
+      <section id="process">
+        <h2>The development process</h2>
+        <ol>
+          <li><strong>Plan:</strong> define the goal, audience and pages.</li>
+          <li><strong>Design:</strong> sketch the layout and choose a visual style.</li>
+          <li><strong>Build:</strong> write the HTML, CSS and JavaScript.</li>
+          <li><strong>Test:</strong> check different browsers and screen sizes.</li>
+          <li><strong>Deploy:</strong> publish the site on a web host.</li>
+        </ol>
+      </section>
+
+      <section id="skills">
+        <h2>Skills every web developer needs</h2>
+        <ul>
+          <li>Responsive design with flexible layouts</li>
+          <li>Version control with Git</li>
+          <li>Debugging with browser developer tools</li>
+          <li>Basic web security and accessibility</li>
+        </ul>
+        <p>For trusted tutorials and references, visit <a href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN Web Docs</a>.</p>
+      </section>
+
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 DevJournal. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
